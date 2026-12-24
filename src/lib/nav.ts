@@ -12,6 +12,7 @@ export const SECTIONS: SectionMeta[] = [
   { id: 'work', label: 'Work' },
   { id: 'education', label: 'Education' },
   { id: 'achievements', label: 'Achievements' },
+  { id: 'blog', label: 'Blog' },
 ]
 
 export const CONTACT_ID = 'contact'

@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Building a Deterministic Voice Agent Audit Framework: Zero Double-Fills, Hash-Chained Audits, and 98 Calls/sec on SQLite",
+    "url": "https://vishalkumarojha.hashnode.dev/building-a-deterministic-voice-agent-audit-framework-zero-double-fills-hash-chained-audits-and-98-calls-sec-on-sqlite",
+    "date": "2026-12-06",
+    "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/bbde3461-8758-4092-ab2d-74ea9ba4937f.png"
+  },
+  {
+    "title": "From Pixels to Narration: Engineering a Multimodal Accessibility System for the Visually Impaired",
+    "url": "https://vishalkumarojha.hashnode.dev/from-pixels-to-narration-engineering-a-multimodal-accessibility-system-for-the-visually-impaired",
+    "date": "2026-11-02",
+    "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/74672f2f-a8ed-4125-aecd-92fef6cfc608.png"
+  },
+  {
+    "title": "Building EaseOut: A React Native Productivity App on Firebase and Gemini",
+    "url": "https://vishalkumarojha.hashnode.dev/building-easeout-a-react-native-productivity-app-on-firebase-and-gemini",
+    "date": "2026-11-02",
+    "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/dc0509f5-70b2-4e0e-ae88-f71fb95e0097.png"
+  },
+  {
+    "title": "How Notion Scales a Simple User Interface: Blocks, Databases, and On-Demand Loading",
+    "url": "https://vishalkumarojha.hashnode.dev/how-notion-scales-a-simple-user-interface-blocks-databases-and-on-demand-loading",
+    "date": "2026-11-02",
+    "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/bf066329-ba71-4d02-a3ad-cb4e445f3cc3.png"
+  },
+  {
+    "title": "How I Built a Human-in-the-Loop AI Job Application Pipeline with Expo, Firestore, and Vercel",
+    "url": "https://vishalkumarojha.hashnode.dev/how-i-built-a-human-in-the-loop-ai-job-application-pipeline-with-expo-firestore-and-vercel",
+    "date": "2026-11-01",
+    "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/b7516e12-4eca-4b23-b98b-e88ce7732e4c.png"
+  },
+  {
+    "title": "Calibration Is Not Accuracy: Building a Reproducible Decision-Policy Study for Chest X-Rays",
+    "url": "https://vishalkumarojha.hashnode.dev/calibration-is-not-accuracy-building-a-reproducible-decision-policy-study-for-chest-x-rays",
+    "date": "2026-11-01",
+    "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/a9dd48bc-7603-4222-9c36-ea33ea86f986.png"
+  }
+]

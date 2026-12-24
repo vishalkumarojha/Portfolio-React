@@ -9,6 +9,7 @@ import Projects from './components/Projects'
 import Education from './components/Education'
 import Publications from './components/Publications'
 import Achievements from './components/Achievements'
+import Blog from './components/Blog'
 import ProfileCard from './components/ProfileCard'
 import Footer from './components/Footer'
 import { NAV_OFFSET, SECTIONS } from './lib/nav'
@@ -85,6 +86,7 @@ export default function App() {
             <Projects />
             <Education />
             <Achievements />
+            <Blog />
           </main>
 
           <aside className="hidden xl:block xl:pt-32">
