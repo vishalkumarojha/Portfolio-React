@@ -1,27 +1,30 @@
 {
   "personal_info": {
     "name": "Vishal Kumar Ojha",
-    "tagline": "Student | Developer",
+    "tagline": "Final-year CSE Student | Software Developer",
     "roles": [
-      "Editor @Growth Square | Software Engineer | AI & Product Development | Cloud & Full-Stack"
+      "Final-year CSE Student",
+      "Software Developer",
+      "Full-Stack & AI",
+      "Open to 2027 Graduate Roles"
     ],
     "about_texts": [
-      "Hey, I'm Vishal Kumar Ojha, a pre final-year student at VIT Bhopal University, passionate about building impactful full-stack web applications and AI-driven solutions. As the developer and contributor to various academic research projects, I specialize in full-stack development using React.js, Node.js, and Python, alongside machine learning and cloud technologies like AWS.",
-      "Beyond coding, I actively engage in research, presenting papers at conferences, and exploring areas like cybersecurity and healthcare technology. I have practical experience in automation, NLP models, and leading tech initiatives within my academic and startup ventures.",
-      "I am always eager to learn, innovate, and collaborate on challenging projects. Whether building scalable software, deploying cloud solutions, or researching AI applications, I strive to push boundaries and create meaningful impact. Let's connect and build remarkable technology together!"
+      "Hey, I'm Vishal Kumar Ojha, a final-year B.Tech Computer Science and Engineering student at VIT Bhopal University, specializing in Health Informatics and expecting to graduate in March 2027.",
+      "I enjoy building practical software across web, mobile and applied AI. My experience includes React and TypeScript interfaces, Python and Django REST APIs, SQL databases, automated testing, and integrating frontend features with Java Spring Boot services. I've also worked with technical documentation and Adobe Experience Manager.",
+      "My projects include ArnoCodes, the Job-ApplierX workflow within EaseOut, and ArnoX, which is connected to my co-authored IEEE research paper on multimodal accessibility. I'm currently looking for graduate software engineering, full-stack, applied AI and related technical opportunities."
     ],
     "stats": [
       {
-        "value": "4+",
-        "label": "Years Experience"
+        "value": "2027",
+        "label": "Expected Graduation"
       },
       {
-        "value": "50+",
-        "label": "Projects Completed"
+        "value": "3",
+        "label": "Core Work Experiences"
       },
       {
-        "value": "20+",
-        "label": "Happy Clients"
+        "value": "1",
+        "label": "IEEE Publication"
       }
     ],
     "resume_url": "https://docs.google.com/document/d/1BcxcuZkgRLkzBlR_NGt8envOhLIDYnuAea99qxhufFw/edit?tab=t.8ugd522sig0u",
@@ -40,8 +43,8 @@
       "degree": "B.Tech CSE (Specialization in Health Informatics)",
       "institution": "VIT Bhopal University",
       "location": "(Bhopal, Madhya Pradesh)",
-      "period": "2023 - Present",
-      "description": "I am currently a second-year student at VIT Bhopal University, pursuing a B.Tech. in Computer Science and Engineering with a specialization in Health Informatics. Throughout my 1st year, My Cumulative GPA is 9.4"
+      "period": "2023 - Mar 2027 (Expected)",
+      "description": "Final-year B.Tech student specializing in Health Informatics. My coursework and projects span software engineering, databases, applied AI and accessibility technology. Expected graduation: March 2027."
     },
     {
       "degree": "NEET U.G. Preparation",
@@ -53,40 +56,42 @@
   ],
   "projects": [
     {
-      "title": "EaseOut",
-      "description": "EaseOut is an all-in-one smart productivity application designed to simplify modern work life by combining task management, job application tracking, communication tools, and secure personal organization in one platform.",
+      "title": "EaseOut / Job-ApplierX",
+      "description": "A mobile productivity and AI-assisted job application workflow that structures job requirements, prepares outreach drafts and keeps the user in control of external actions.",
       "image": "/easeout.jpeg",
       "category": "Productivity",
       "technologies": [
-        "React Native",
-        "Node.js",
-        "Tailwind CSS",
-        "Appwrite"
+        "React Native (Expo)",
+        "TypeScript",
+        "Claude API",
+        "Firebase Firestore"
       ],
-      "link": "https://github.com/vishalkumarojha",
-      "problem": "Productivity apps commonly focus on fragmented workflows, making it hard to track jobs and tasks in one place.",
-      "solution": "Built a consolidated platform for task management, job tracking, and secure communication.",
-      "result": "Simplifies modern work life with a centralized smart productivity hub."
+      "link": "https://github.com/vishalkumarojha/Job-Autoapplier",
+      "problem": "Job applications involve repetitive work: interpreting listings, reviewing suggested matches and preparing outreach without losing track of decisions.",
+      "solution": "Built an AI-assisted workflow for extracting structured job details, validating output and generating reviewable drafts. Separated approval and sending so editing a draft resets its approval.",
+      "result": "Implemented a human-in-the-loop prototype and verified approval and failure paths with mocked AI and email services; no live sending or production adoption claimed."
     },
     {
       "title": "ArnoCodes",
-      "description": "A comprehensive 225-lesson Data Structures and Algorithms course covering 25 essential steps from basic programming to advanced topics, with in-depth lectures and lessons.",
+      "description": "A learning and coding-practice platform built with React and TypeScript, with programming roadmaps, practice material and an interactive code editor.",
       "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?q=80&w=2128&auto=format&fit=crop",
       "category": "Education",
       "technologies": [
-        "React.js",
+        "React",
         "TypeScript",
-        "PostgreSQL",
-        "Node.js"
+        "Vite",
+        "Tailwind CSS",
+        "Judge0 API",
+        "Vercel"
       ],
-      "link": "https://github.com/vishalkumarojha",
-      "problem": "Lack of structured, step-by-step DSA learning paths for developers.",
-      "solution": "Developed a full-scale learning platform with 25 distinct modules and 225 detailed lessons.",
-      "result": "Empowers developers to master DSA through a structured, lecture-based approach."
+      "link": "https://github.com/vishalkumarojha/ArnoCodes",
+      "problem": "Students need a structured way to learn programming concepts and practice code in one place.",
+      "solution": "Co-developed the learning platform and built a practice editor with language selection, custom input and Judge0 execution results and error handling.",
+      "result": "Provides a place to browse organized learning material and run practice problems using an external execution service."
     },
     {
       "title": "ArnoX (Image to Speech Converter App)",
-      "description": "ArnoX is an image-to-speech narration app designed to assist visually impaired individuals. The app captures photos of objects, describes their appearance, recognizes written characters, and narrates them effectively.",
+      "description": "A Flutter accessibility app that captures or imports images, extracts visible text and supports spoken OCR output, with image labels and saved history.",
       "image": "https://github.com/vishalkumarojha/Portfolio-React/blob/main/src/assets/drawer.png?raw=true",
       "category": "App Development",
       "technologies": [
@@ -96,27 +101,26 @@
         "Google ML Kit"
       ],
       "link": "https://github.com/vishalkumarojha/ArnoX",
-      "problem": "Visually impaired individuals face challenges in identifying objects and reading text in their environment.",
-      "solution": "Developed a mobile application that uses machine learning to identify objects and text in images, converting them to speech.",
-      "result": "Created an accessible tool that helps visually impaired users navigate their environment more independently.",
-      "collaboration": "Developed it during the University Project Exibition 1"
+      "problem": "People with visual impairments can encounter visual information that is difficult to access using text-only tools.",
+      "solution": "Worked on a Flutter application using Google ML Kit for text recognition and image labeling, with text-to-speech for recognized text and Firebase history.",
+      "result": "A mobile prototype for reading recognized text aloud, connected to the broader multimodal narration research. The repository implementation and the paper's research pipeline are distinct.",
+      "collaboration": "VIT Bhopal Project Exhibition 1"
     },
     {
-      "title": "AdVITya’26: [ flagship Annual Techno-Cultural and sports fest of VITB University]",
-      "description": "The Website hosted 130+ Technical and Non-technical Events along with their registration,The Website has Key Highlights , Celebrity , organiser , guest speakers , listed along with a ticketing system",
+      "title": "AdVITya ’26: VIT Bhopal Annual Techno-Cultural and Sports Fest",
+      "description": "The festival website showcases event listings, highlights, speakers and registration information for AdVITya 2026.",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAakBLxIbukhOWbrsVaD0gWGHZc5ja7XTgX87QTIJshZtZ2ZZ6_w0LdQf6V0da1oJTlVY&usqp=CAU?height=600&width=600",
       "category": "Web Development",
       "technologies": [
-        "React.js",
-        "Javascript",
-        "Appwrite",
-        "Typescript",
+        "React",
+        "TypeScript",
+        "Vite",
         "Tailwind CSS"
       ],
-      "link": "https://vitbhopal.ac.in/advitya2025/",
-      "problem": "AdVITya’25: [ flagship Annual Techno-Cultural and sports fest of VITB University] needed a website to host 130+ Technical and Non-technical Events along with their registration.",
-      "solution": "Built The Website hosted 130+ Technical and Non-technical Events along with their registration, The Website handled 600K request in 30 days consuming 550 GB of bandwidth ,The Website has Key Highlights , Celebrity , organiser , guest speakers , listed along with a ticketing system",
-      "result": "Website handled 600K request in 30 days consuming 550 GB of bandwidth,hosted 130+ Technical and Non-technical Events along with their registration,"
+      "link": "https://github.com/vishalkumarojha/adVITya26",
+      "problem": "The festival needed a responsive site to help participants discover events and view details.",
+      "solution": "Contributed to the site and fixed event-details modal scrolling, allowing independent modal scrolling while pausing the background.",
+      "result": "Improved navigation of event details without disrupting the underlying event page."
     },
     {
       "title": "Farm-O-Help",
@@ -141,41 +145,43 @@
   "experiences": [
     {
       "company": "The Growth Square",
-      "position": "Editor",
+      "position": "Technical Documentation Editor",
       "department": "Personal Branding Agency",
-      "period": "Sep 2026 - Present",
+      "period": "Sep 2026 - Nov 2026",
       "type": "Full-time",
       "location": "Bengaluru, Karnataka, India",
-      "mode": "Hybrid"
+      "mode": "Hybrid",
+      "description": "Edited technical content and documentation for client-facing deliverables and worked with Adobe Experience Manager (AEM). Coordinated changes and priorities against editorial deadlines."
     },
     {
-      "company": "scramble labs",
-      "position": "Software Engineer Intern",
-      "period": "Feb 2025 - Aug 2026",
+      "company": "Hindalco Industries Limited",
+      "logo": "https://logo.clearbit.com/hindalco.com",
+      "position": "Project Intern, IT Department",
+      "period": "May 2026 - Jun 2026",
+      "type": "Internship",
+      "location": "Renukoot, Uttar Pradesh, India",
+      "mode": "On-site",
+      "description": "Worked on a car rental portal, focusing on the customer sign-up interface in React and Next.js and integrating it with Java Spring Boot backend services. Supported SQL reporting and record retrieval, gaining experience with database-backed internal workflows."
+    },
+    {
+      "company": "Scramble Labs",
+      "position": "Software Engineering Intern",
+      "period": "Mar 2025 - Apr 2026",
       "type": "Software Engineering",
-      "location": "Remote",
-      "mode": "Remote",
-      "description": "Helped in developing and enhancing software features by collaborating with engineering teams to design, implement, and test scalable applications.\n\nParticipated in the complete software development lifecycle, including requirement analysis, debugging, code reviews, and performance optimization.\n\nWorked with modern development tools, frameworks, and best practices to deliver reliable solutions while improving application functionality and user experience.",
+      "location": "Delhi, India",
+      "mode": "Hybrid",
+      "description": "Built two REST APIs using Python, Django and PostgreSQL, with request validation for incoming data. Optimized database queries for record retrieval and wrote 15 automated unit and integration tests.\n\nFixed a React navigation issue and documented Git merge steps to support team integration.",
       "logo": "https://logo.clearbit.com/scramblelabs.com"
     },
     {
-      "company": "scramble labs",
+      "company": "Scramble Labs",
       "logo": "https://logo.clearbit.com/scramblelabs.com",
       "position": "Founder’s Office Intern",
       "period": "Jan 2026 - Feb 2026",
       "type": "Internship",
       "location": "Delhi, India",
       "mode": "Hybrid",
-      "description": "Orchestrated GTM outreach across 12 B2B partners and 18 startups, securing 5 enterprise clients across 4 events, driving revenue growth and faster execution in an early-stage startup environment.\n\nLed B2B2C student acquisition for the School of Startups cohort, achieving a 40% conversion rate (4/10 universities pitched) in Madhya Pradesh and securing 26 paid sign-ups, generating ₹5,20,000 in top-line revenue.\n\nBuilt dashboards, SOPs, and workflow automations using Google Sheets, Notion, Airtable, HubSpot, and Google Apps Script to streamline outreach, follow-ups, and cross-functional coordination, while supporting campus ambassador performance through regular reviews and bottleneck resolution, reducing manual follow-up time and increasing lead conversion."
-    },
-    {
-      "company": "Hindalco Industries Limited",
-      "logo": "https://logo.clearbit.com/hindalco.com",
-      "position": "Project Engineering Intern",
-      "period": "May 2026 - Jun 2026",
-      "type": "Internship",
-      "location": "Renukut, Uttar Pradesh, India",
-      "mode": "On-site"
+      "description": "Proposed a campus ambassador program and worked with the team on university outreach, event partnerships and sponsorship proposals across Madhya Pradesh. Helped structure the campus partnership approach and prepare MOUs."
     },
     {
       "company": "Pawzz Foundation",
@@ -465,7 +471,7 @@
       ]
     },
     {
-      "title": "AWS Certified Advanced Networking - Speciality",
+      "title": "Advanced AWS Networking – Specialty (Udemy Course)",
       "issuer": "Udemy",
       "date": "June 2024",
       "credentialId": "UC-b6fe4c60-d6f1-4d95-8c59-49d1af9c958",
@@ -486,7 +492,7 @@
     {
       "title": "Technical Lead - AdVITya '26",
       "year": "2026",
-      "description": "Leading the technical infrastructure and web development for the annual techno-cultural fest of VIT Bhopal University.",
+      "description": "Led technical coordination and contributed to the festival event website, including an event-details modal scrolling fix.",
       "icon": "code"
     },
     {
@@ -508,9 +514,9 @@
       "icon": "award"
     },
     {
-      "title": "3X Hactoberfest Contributer",
+      "title": "Hacktoberfest Open-Source Contributor",
       "year": "2024",
-      "description": "I proudly received the 3xHacktoberfest goodies, celebrating my contributions to open-source projects during this collaborative initiative.",
+      "description": "Participated in Hacktoberfest and contributed to open-source projects, with more than four pull requests merged.",
       "icon": "star"
     },
     {
@@ -522,25 +528,17 @@
   ],
   "publications": [
     {
-      "title": "A Multimodal Narration System for Enhancing Accessibility for the Visually Impaired",
-      "authors": "Dr.Swagat samanyantara , Vishal Ojha , Mansi Kaushik , Abhishek Kumar , Rishav Mishra",
-      "journal": "International Conference on Cognitive, Green and Ubiquitous Computing (IC-CGU)",
+      "title": "Multimodal Narration System for Enhancing Accessibility for the Visually Impaired",
+      "authors": "Swagat Kumar Samantaray, Mansi Kaushik, Vishal Kumar Ojha, Rishav Mishra, Abhishek Kumar",
+      "journal": "2nd International Conference on Cognitive, Green and Ubiquitous Computing (IC-CGU)",
       "location": "C. V. Raman Global University , Bhubaneswar",
-      "date": "Nov. 2025",
+      "date": "2025",
       "doi": "10.1109/IC-CGU67042.2025.11337992",
       "link": "https://ieeexplore.ieee.org/document/11337992",
-      "description": "This paper presents Arnox, an AI-driven multi-modal image narration system that improves accessibility for visually impaired individuals by integrating Optical Character Recognition (OCR), image and video captioning, and Text-to-Speech (TTS) synthesis. The framework enables real-time narration of both textual and visual content through a mobile app, allowing users to receive descriptive audio feedback from images and videos, thereby enhancing digital inclusion and autonomy for users with visual impairments."
+      "description": "Co-authored research on an AI-assisted multimodal image and video narration system combining optical character recognition, captioning and text-to-speech to explore accessibility for visually impaired users. The paper describes the research architecture; the ArnoX mobile prototype implements a related OCR and narration workflow."
     }
   ],
   "skills": [
-    {
-      "name": "C",
-      "category": "Programming Languages"
-    },
-    {
-      "name": "C++",
-      "category": "Programming Languages"
-    },
     {
       "name": "Java",
       "category": "Programming Languages"
@@ -550,11 +548,27 @@
       "category": "Programming Languages"
     },
     {
-      "name": "JavaScript",
+      "name": "TypeScript",
       "category": "Programming Languages"
     },
     {
-      "name": "TypeScript",
+      "name": "React.js",
+      "category": "Frontend Development"
+    },
+    {
+      "name": "SQL",
+      "category": "Programming Languages"
+    },
+    {
+      "name": "C",
+      "category": "Programming Languages"
+    },
+    {
+      "name": "C++",
+      "category": "Programming Languages"
+    },
+    {
+      "name": "JavaScript",
       "category": "Programming Languages"
     },
     {
@@ -567,10 +581,6 @@
     },
     {
       "name": "Tailwind CSS",
-      "category": "Frontend Development"
-    },
-    {
-      "name": "React.js",
       "category": "Frontend Development"
     },
     {
@@ -668,6 +678,42 @@
     {
       "name": "Figma",
       "category": "UI/UX Design"
+    },
+    {
+      "name": "Spring Boot",
+      "category": "Backend Development"
+    },
+    {
+      "name": "REST APIs",
+      "category": "Backend Development"
+    },
+    {
+      "name": "Google ML Kit",
+      "category": "App Development"
+    },
+    {
+      "name": "Claude API",
+      "category": "AI/ML & Data Science"
+    },
+    {
+      "name": "Adobe Experience Manager (AEM)",
+      "category": "Content Creation"
+    },
+    {
+      "name": "Jira",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Confluence",
+      "category": "Productivity & Collaboration"
+    },
+    {
+      "name": "Postman",
+      "category": "Development"
+    },
+    {
+      "name": "Automated API Testing",
+      "category": "Development"
     }
   ],
   "what_id_do": [
