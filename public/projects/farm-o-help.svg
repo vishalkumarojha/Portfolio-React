@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t d">
+<title id="t">Farm-O-Help</title><desc id="d">Image capture to TensorFlow prediction to Flask / Flutter response</desc>
+<rect width="640" height="480" fill="#f7f7f5"/><path d="M40 38H600M40 442H600" stroke="#d6d5d1"/>
+<text x="40" y="68" font-family="monospace" font-size="14" letter-spacing="2" fill="#666">LEAF IMAGE CLASSIFICATION</text>
+<text x="40" y="119" font-family="Arial,sans-serif" font-weight="600" font-size="42" fill="#171717">Farm-O-Help</text>
+<rect x="40" y="153" width="560" height="68" rx="10" fill="white" stroke="#d6d5d1"/><text x="62" y="195" font-family="monospace" font-size="15" fill="#777">01</text><text x="109" y="195" font-family="Arial,sans-serif" font-size="23" fill="#202020">Image capture</text><path d="M320 221v18m-5-5 5 5 5-5" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="40" y="244" width="560" height="68" rx="10" fill="white" stroke="#d6d5d1"/><text x="62" y="286" font-family="monospace" font-size="15" fill="#777">02</text><text x="109" y="286" font-family="Arial,sans-serif" font-size="23" fill="#202020">TensorFlow prediction</text><path d="M320 312v18m-5-5 5 5 5-5" fill="none" stroke="#777" stroke-width="1.5"/>
+<rect x="40" y="335" width="560" height="68" rx="10" fill="white" stroke="#d6d5d1"/><text x="62" y="377" font-family="monospace" font-size="15" fill="#777">03</text><text x="109" y="377" font-family="Arial,sans-serif" font-size="23" fill="#202020">Flask / Flutter response</text>
+</svg>

@@ -20,7 +20,7 @@ function ProjectImage({ project }: { project: Project }) {
         alt={project.title}
         loading="lazy"
         onError={() => setFailed(true)}
-        className="h-full w-full object-cover"
+        className="h-full w-full object-contain"
       />
     </div>
   )

@@ -56,25 +56,63 @@
   ],
   "projects": [
     {
-      "title": "EaseOut / Job-ApplierX",
-      "description": "A mobile productivity and AI-assisted job application workflow that structures job requirements, prepares outreach drafts and keeps the user in control of external actions.",
-      "image": "/easeout.jpeg",
-      "category": "Productivity",
+      "title": "Job-ApplierX / EaseOut",
+      "description": "A human-in-the-loop AI job application assistant for reviewing job requirements, matching résumés and drafting outreach without sending before approval.",
+      "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/b7516e12-4eca-4b23-b98b-e88ce7732e4c.png",
+      "category": "AI & Full-Stack",
       "technologies": [
         "React Native (Expo)",
         "TypeScript",
         "Claude API",
-        "Firebase Firestore"
+        "Firebase Firestore",
+        "Vercel"
       ],
       "link": "https://github.com/vishalkumarojha/Job-Autoapplier",
-      "problem": "Job applications involve repetitive work: interpreting listings, reviewing suggested matches and preparing outreach without losing track of decisions.",
-      "solution": "Built an AI-assisted workflow for extracting structured job details, validating output and generating reviewable drafts. Separated approval and sending so editing a draft resets its approval.",
-      "result": "Implemented a human-in-the-loop prototype and verified approval and failure paths with mocked AI and email services; no live sending or production adoption claimed."
+      "problem": "Job applications involve repetitive research, matching and outreach, but automation must not take external actions without consent.",
+      "solution": "The workflow extracts structured job details, validates AI output and generates editable drafts. Approval is tied to the exact draft version and cleared whenever the draft changes.",
+      "result": "An offline-tested prototype covering approval, edited drafts and failure paths using mocked AI and email services."
+    },
+    {
+      "title": "Voice Agent Audit Framework",
+      "description": "A deterministic safety-evaluation layer for simulated AI voice agents, with idempotent event processing, policy checks and a verifiable audit trail.",
+      "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/bbde3461-8758-4092-ab2d-74ea9ba4937f.png",
+      "category": "Backend & AI Safety",
+      "technologies": [
+        "Python",
+        "FastAPI",
+        "SQLite",
+        "Pydantic",
+        "YAML",
+        "Docker",
+        "pytest"
+      ],
+      "link": "https://github.com/vishalkumarojha/Yubi",
+      "problem": "Voice-agent events can arrive more than once or out of order, making policy checks and audit records unreliable.",
+      "solution": "The prototype validates events, buffers sequence gaps, applies deterministic rules and writes findings and a SHA-256 hash-chained audit trail through SQLite transactions.",
+      "result": "Includes automated tests, a synthetic benchmark and a human-review escalation queue. The project evaluates simulation behavior rather than production safety guarantees."
+    },
+    {
+      "title": "Chest X-ray Calibration Study",
+      "description": "A reproducible machine-learning research study on calibration and class-specific decision thresholds for a frozen chest X-ray classifier.",
+      "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/a9dd48bc-7603-4222-9c36-ea33ea86f986.png",
+      "category": "Applied AI Research",
+      "technologies": [
+        "Python",
+        "PyTorch",
+        "DenseNet121",
+        "scikit-learn",
+        "SciPy",
+        "Grad-CAM"
+      ],
+      "link": "https://github.com/vishalkumarojha/Heart-imaging-modelilty",
+      "problem": "High classification AUROC does not mean predicted probabilities are calibrated or a fixed threshold is appropriate for decisions.",
+      "solution": "Evaluated a frozen multi-label DenseNet121 with patient-disjoint splits, validation-fitted calibration and threshold policies, and held-out error analysis.",
+      "result": "Found that temperature scaling lowered validation log loss but increased held-out binned calibration error; a separate logistic calibration comparison improved that error. External and clinical validation remain pending."
     },
     {
       "title": "ArnoCodes",
       "description": "A learning and coding-practice platform built with React and TypeScript, with programming roadmaps, practice material and an interactive code editor.",
-      "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?q=80&w=2128&auto=format&fit=crop",
+      "image": "/projects/arnocodes.svg",
       "category": "Education",
       "technologies": [
         "React",
@@ -90,9 +128,9 @@
       "result": "Provides a place to browse organized learning material and run practice problems using an external execution service."
     },
     {
-      "title": "ArnoX (Image to Speech Converter App)",
+      "title": "ArnoX: Multimodal Accessibility",
       "description": "A Flutter accessibility app that captures or imports images, extracts visible text and supports spoken OCR output, with image labels and saved history.",
-      "image": "https://github.com/vishalkumarojha/Portfolio-React/blob/main/src/assets/drawer.png?raw=true",
+      "image": "https://cdn.hashnode.com/uploads/covers/66fc3f0d2d6a5ab57529b5fe/74672f2f-a8ed-4125-aecd-92fef6cfc608.png",
       "category": "App Development",
       "technologies": [
         "Flutter",
@@ -107,9 +145,42 @@
       "collaboration": "VIT Bhopal Project Exhibition 1"
     },
     {
+      "title": "SentinelX WinterShield",
+      "description": "A collaborative hackathon prototype exploring explainable risk monitoring for simulated winter-relief donations and payouts.",
+      "image": "/projects/sentinelx.svg",
+      "category": "Cybersecurity & Analytics",
+      "technologies": [
+        "Python",
+        "Rule-based detection",
+        "Automated testing"
+      ],
+      "link": "https://github.com/vishalkumarojha/sentinelx-wintershield",
+      "problem": "Relief operations need a way to flag suspicious donation and payout patterns for review.",
+      "solution": "The team repository includes a financial-fraud analysis module that validates transaction inputs and returns rule-based findings with supporting evidence.",
+      "result": "A team proof of concept with a financial-risk module and automated tests in the public repository; no live transactions or production monitoring.",
+      "collaboration": "Hackathon team project"
+    },
+    {
+      "title": "Telco Customer Churn Analysis",
+      "description": "An analytics and machine-learning project investigating customer retention using SQL cleaning, interactive dashboards and a Random Forest classifier.",
+      "image": "/projects/telco-churn.svg",
+      "category": "Data Analytics & ML",
+      "technologies": [
+        "SQL Server",
+        "Python",
+        "pandas",
+        "Power BI",
+        "scikit-learn"
+      ],
+      "link": "https://github.com/vishalkumarojha/Customer-Churn-Analysis",
+      "problem": "Customer churn is hard to interpret without clean data and comparisons across plans, service types and tenure.",
+      "solution": "Cleaned and transformed the Telco dataset, compared churn by contract and tenure, and evaluated a Random Forest using an 80/20 split and classification metrics.",
+      "result": "Identified month-to-month contracts and shorter tenure as higher-churn segments in the dataset and proposed targeted retention outreach."
+    },
+    {
       "title": "AdVITya ’26: VIT Bhopal Annual Techno-Cultural and Sports Fest",
       "description": "The festival website showcases event listings, highlights, speakers and registration information for AdVITya 2026.",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAakBLxIbukhOWbrsVaD0gWGHZc5ja7XTgX87QTIJshZtZ2ZZ6_w0LdQf6V0da1oJTlVY&usqp=CAU?height=600&width=600",
+      "image": "https://raw.githubusercontent.com/vishalkumarojha/adVITya26/main/public/Images/AdvityaTitle.png",
       "category": "Web Development",
       "technologies": [
         "React",
@@ -124,22 +195,21 @@
     },
     {
       "title": "Farm-O-Help",
-      "description": "A mobile applications to help farmers to identify diesese of plants , improve its yield ,predict wheather , and rent tools cheaply available in the market",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbwQ_S2nvM5EUvF5zJfuavvdIOm9Ojebskgw&s?height=600&width=600",
-      "category": "Machine Learning",
+      "description": "A plant disease detection prototype that classifies leaf images and exposes predictions through a web app, an API and a Flutter interface.",
+      "image": "/projects/farm-o-help.svg",
+      "category": "Applied Machine Learning",
       "technologies": [
+        "Python",
+        "TensorFlow/Keras",
+        "Flask",
+        "Streamlit",
         "Flutter",
-        "machine learning",
-        "Dart",
-        "Firebase",
-        "Kraggle dataset",
-        "Google Collab",
-        "Python"
+        "Dart"
       ],
-      "link": "https://github.com/vishalkumarojha",
-      "problem": "Traditional it lacks an applications to help farmers to identify diesese of plants , improve its yield ,predict wheather , and rent tools cheaply available in the market",
-      "solution": "Developed a cross platform application identify diesese of plants , improve its yield ,predict wheather , and rent tools cheaply available in the market",
-      "result": "Its detect diseases , Provide tool rental facility and predict the soil and weather of the area .Features - Secured Authentication , Multilingual for efficient use, Smart connect , Weather"
+      "link": "https://github.com/vishalkumarojha/Farm-O-Help",
+      "problem": "Identifying a plant disease from leaf images can be difficult without access to an expert.",
+      "solution": "Explored image classification using the Kaggle New Plant Diseases Dataset and TensorFlow. Connected trained-model inference to Streamlit and a Flask prediction API for a Flutter client.",
+      "result": "A research and software prototype that returns a predicted class and model confidence for an uploaded leaf image; not a validated field diagnostic."
     }
   ],
   "experiences": [
