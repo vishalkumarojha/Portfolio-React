@@ -11,7 +11,7 @@ export default function About() {
     <Section
       id="about"
       label="About"
-      title="Student. Developer. Writer."
+      title="Developer. Builder. Writer."
       action={<span className="eyebrow">VIT Bhopal University</span>}
     >
       <div className="grid gap-10 lg:grid-cols-[minmax(0,20rem)_minmax(0,1fr)] lg:gap-16">

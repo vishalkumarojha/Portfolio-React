@@ -1,15 +1,12 @@
 {
   "personal_info": {
     "name": "Vishal Kumar Ojha",
-    "tagline": "Final-year CSE Student | Software Developer",
+    "tagline": "Software Engineer | Full-Stack Development & Applied AI",
     "roles": [
-      "Final-year CSE Student",
-      "Software Developer",
-      "Full-Stack & AI",
-      "Open to 2027 Graduate Roles"
+      "Software Engineer | Full-Stack Development & Applied AI"
     ],
     "about_texts": [
-      "Hey, I'm Vishal Kumar Ojha, a final-year B.Tech Computer Science and Engineering student at VIT Bhopal University, specializing in Health Informatics and expecting to graduate in March 2027.",
+      "Hey, I'm Vishal Kumar Ojha, a software engineer focused on full-stack development and applied AI. I'm also completing my B.Tech in Computer Science and Engineering at VIT Bhopal University, specializing in Health Informatics, with graduation expected in March 2027.",
       "I enjoy building practical software across web, mobile and applied AI. My experience includes React and TypeScript interfaces, Python and Django REST APIs, SQL databases, automated testing, and integrating frontend features with Java Spring Boot services. I've also worked with technical documentation and Adobe Experience Manager.",
       "My projects include ArnoCodes, the Job-ApplierX workflow within EaseOut, and ArnoX, which is connected to my co-authored IEEE research paper on multimodal accessibility. I'm currently looking for graduate software engineering, full-stack, applied AI and related technical opportunities."
     ],

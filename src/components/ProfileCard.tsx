@@ -4,7 +4,7 @@ import { getSocialIcon } from '../utils/icons'
 const CARD_LINKS = socialByName(['GitHub', 'LinkedIn', 'Instagram', 'Topmate'])
 
 export default function ProfileCard() {
-  const { name, roles, photos } = personal
+  const { name, tagline, photos } = personal
 
   return (
     <div className="animate-fadeIn w-full rounded-2xl border border-hairline bg-white p-5 sm:p-6">
@@ -22,7 +22,7 @@ export default function ProfileCard() {
           {name}
         </h3>
         <p className="mt-1 px-1 text-[12px] leading-relaxed text-ink-soft">
-          {roles.slice(0, 2).join(' • ')}
+          {tagline}
         </p>
 
         <p className="mt-5 flex items-center justify-center gap-2 rounded-xl border border-hairline bg-surface px-3 py-2.5">

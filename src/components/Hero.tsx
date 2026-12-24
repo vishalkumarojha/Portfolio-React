@@ -2,13 +2,8 @@ import { useState } from 'react'
 import { contact, personal } from '../lib/data'
 import SocialModal from './SocialModal'
 
-const ROLE_LINES: string[][] = []
-for (let index = 0; index < personal.roles.length; index += 2) {
-  ROLE_LINES.push(personal.roles.slice(index, index + 2))
-}
-
 export default function Hero() {
-  const { name, photos, resume_url } = personal
+  const { name, tagline, photos, resume_url } = personal
   const [isModalOpen, setIsModalOpen] = useState(false)
 
   return (
@@ -20,11 +15,7 @@ export default function Hero() {
           <h1 className="display mt-7 text-[clamp(2.5rem,6.4vw,5.25rem)]">{name}</h1>
 
           <p className="mt-7 max-w-[52ch] text-[clamp(1.05rem,1.9vw,1.35rem)] leading-[1.45] text-ink-soft">
-            {ROLE_LINES.map((line, index) => (
-              <span key={index} className="block">
-                {line.join(' • ')}
-              </span>
-            ))}
+            {tagline}
           </p>
 
           <p className="mt-8 inline-flex items-center gap-2 text-sm text-ink-mute">
